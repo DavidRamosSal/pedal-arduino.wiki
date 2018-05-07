@@ -18,4 +18,5 @@ To be continued...
 ![En protoboard](https://www.electrosmash.com/media/kunena/attachments/1056/20180119_072017.jpg)
 
 
-* 
+* Acá alguien documentó demasiado bien su aventura 
+https://github.com/tardate/LittleArduinoProjects/tree/master/playground/AudioDSP 
